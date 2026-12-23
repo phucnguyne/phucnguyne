@@ -24,16 +24,17 @@
 <tr>
 <td width="50%" align="center">
 
-**🌿 [Plantly](https://github.com/phucnguyne/Plantly)**
-A plant-care companion app built with React Native.
-`React Native` `TypeScript`
-
-</td>
-<td width="50%" align="center">
-
 **🎵 [Discovery-Music](https://github.com/phucnguyne/Discovery-Music)**
 Music discovery & exploration web app.
 `TypeScript` `Astro` `CSS`
+
+</td>
+</td>
+<td width="50%" align="center">
+
+**⚽ [Football-Analytics-Platform](https://github.com/phucnguyne/Football-Analytics-Platform)**
+Fullstack app for live scores, fixtures, standings & player/team analytics, built with Next.js, real-time WebSocket updates and PostgreSQL.
+`Next.js` `React` `TypeScript` `PostgreSQL`
 
 </td>
 </tr>
@@ -44,12 +45,11 @@ Music discovery & exploration web app.
 Local-first PDF Q&A assistant with hybrid FAISS + BM25 retrieval, OCR for scanned docs, and Ollama-powered answers.
 `Python`
 
-</td>
 <td width="50%" align="center">
 
-**⚽ [Football-Analytics-Platform](https://github.com/phucnguyne/Football-Analytics-Platform)**
-Fullstack app for live scores, fixtures, standings & player/team analytics, built with Next.js, real-time WebSocket updates and PostgreSQL.
-`Next.js` `React` `TypeScript` `PostgreSQL`
+**🌿 [Plantly](https://github.com/phucnguyne/Plantly)**
+A plant-care companion app built with React Native.
+`React Native` `TypeScript`
 
 </td>
 </tr>
