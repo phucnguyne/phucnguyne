@@ -28,6 +28,8 @@
 Music discovery & exploration web app.
 `TypeScript` `Astro` `CSS`
 
+[Live app](https://discovery-music-web.vercel.app/) | [API health](https://discovery-music-api.vercel.app/health)
+
 </td>
 </td>
 <td width="50%" align="center">
